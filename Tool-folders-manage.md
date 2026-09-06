@@ -23,8 +23,8 @@ Folder management: create, delete, list, configure folder-level settings
 | `forwardUrl` | string | No | URL for forwarding (e.g., https://example.com/page) |
 | `stealthUrl` | string | No | URL for forwarding (e.g., https://example.com/page) |
 | `options` | object | No | Optional options parameter. |
-| `mainRecords` | array | No | Optional mainRecords parameter. |
-| `subdomainRecords` | array | No | Optional subdomainRecords parameter. |
+| `mainRecords` | array | No | Main domain records |
+| `subdomainRecords` | array | No | Subdomain records |
 | `email` | string | No | Email address (e.g., admin@example.com) |
 | `renewOption` | string | No | Renewal: auto (renew), donot (expire), reset (default) |
 
@@ -94,7 +94,7 @@ Folder management: create, delete, list, configure folder-level settings
       }
     },
     "mainRecords": {
-      "description": "Optional mainRecords parameter.",
+      "description": "Main domain records",
       "type": "array",
       "items": {
         "type": "object",
@@ -123,7 +123,7 @@ Folder management: create, delete, list, configure folder-level settings
       }
     },
     "subdomainRecords": {
-      "description": "Optional subdomainRecords parameter.",
+      "description": "Subdomain records",
       "type": "array",
       "items": {
         "type": "object",
